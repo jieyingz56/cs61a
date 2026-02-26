@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.ok
+.DS_Store
